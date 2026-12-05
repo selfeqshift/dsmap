@@ -1,0 +1,47 @@
+# map phase-name
+01 1
+02 2
+03 3
+04 4
+05 5
+06 6
+07 7
+08 8
+09 9
+10 A
+11 B
+12 C
+13 D
+14 E
+15 F
+16 G
+17 H
+18 I
+19 J
+20 K
+01 L doubles enemy's status (HP, strength, experience)
+02 M
+03 N
+04 O
+05 P
+06 Q
+07 R
+08 S
+09 T
+10 U
+11 V
+12 W
+13 X
+14 Y
+15 Z
+16 doller symbol (gold symbol)
+17 magical power symbol
+18 crown symbol
+19 human symbol (uses turn meter)
+20 heart symbol (hit point)
+01 hammer symbol (strength) triples enemy's status
+02 huma face (experience)
+03 x mark (unknown)
+04 exclamation
+05 space
+06 space
